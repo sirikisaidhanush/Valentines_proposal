@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(to bottom right, #ffb6c1, #ffe4e9);
+  text-align: center;
+}
+
+/* Heading */
+h1 {
+  font-size: 2.4rem;
+  color: #ff2e63;
+  margin-bottom: 20px;
+}
+
+/* Video Box */
+#video-container {
+  width: 300px;
+  margin-bottom: 25px;
+}
+
+#video-container video {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+button {
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Yes */ 
+#yesBtn {
+  background: #ff4d6d;
+  color: white;
+}
+
+#yesBtn:hover {
+  transform: scale(1.1);
+}
+
+/* No */
+#noBtn {
+  background: white;
+  border: 2px solid #ff4d6d;
+  color: #ff4d6d;
+}
+
+/* Message */
+#message {
+  margin-top: 25px;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #ff2e63;
+}
